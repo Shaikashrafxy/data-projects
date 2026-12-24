@@ -13,4 +13,5 @@ These are example rules: 10% discount on 1000 or more, then 5% tax.
 `python billing.py`
 
 ## What I tested
-(Write the inputs you tried and what happened.)
+- The program said Invalid withdrawal
+- Balance stayed 500.0
