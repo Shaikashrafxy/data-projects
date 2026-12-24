@@ -13,4 +13,5 @@ These are example rules: amounts must be positive; a withdrawal cannot exceed th
 `python bank.py`
 
 ## What I tested
-(Write the inputs you tried and what happened.)
+- Asha: total 217, grade B, Pass
+- Ravi: total 133, grade F, Fail
