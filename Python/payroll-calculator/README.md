@@ -13,4 +13,4 @@ These are example rules: basic of 50,000 or more gets 30% allowance and 15% dedu
 `python payroll.py`
 
 ## What I tested
-(Write the inputs you tried and what happened.)
+- Net salary was 69000.0
