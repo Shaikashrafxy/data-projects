@@ -13,4 +13,5 @@ These are example rules: Excellent from 100,000; Good from 80,000; otherwise Nee
 `python sales.py`
 
 ## What I tested
-(Write the inputs you tried and what happened.)
+- Subtotal 1200, discount 120.0, tax 54.0
+- Final bill 1134.0
