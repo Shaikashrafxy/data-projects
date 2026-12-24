@@ -13,4 +13,5 @@ These are example rules: pass mark 35; A from 75, B from 60, C from 35; failing 
 `python student_performance.py`
 
 ## What I tested
-(Write the inputs you tried and what happened.)
+- Total 280000
+- Highest Asha, lowest Ravi
